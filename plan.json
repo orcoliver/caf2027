@@ -4,7 +4,7 @@
   "raceDate": "2027-02-21",
   "targetPace": "6:10",
   "targetTime": "4:20:12",
-  "totalKm": 924.7,
+  "totalKm": 922.7,
   "maxLongRunKm": 35,
   "weeks": [
     {
@@ -433,12 +433,12 @@
     },
     {
       "num": 9,
-      "fase": "Desarrollo",
-      "nota": "Consolidación de bloques MP en jueves y tirada larga con cuestas al final.",
+      "fase": "Desarrollo · CARRERA 10K",
+      "nota": "Preparación y **Carrera 10K Seguros Horizonte (Chacao) el domingo 6-dic a ritmo de competencia (opción de podio)**. Jueves sube a 11 km (6 F + 5 @6:10) para compensar volumen aeróbico.",
       "fechas": "30 nov – 6 dic",
       "startDate": "2026-11-30",
       "endDate": "2026-12-06",
-      "km": 51,
+      "km": 47,
       "dias": [
         {
           "dia": "Lun",
@@ -450,7 +450,7 @@
           "dia": "Mar",
           "fecha": "1 dic",
           "isoDate": "2026-12-01",
-          "sesion": "Pista 6×1000 m @5:20 rec 2' (10)"
+          "sesion": "Pista 6×1000 m @5:00 rec 2' (10)"
         },
         {
           "dia": "Mié",
@@ -462,13 +462,13 @@
           "dia": "Jue",
           "fecha": "3 dic",
           "isoDate": "2026-12-03",
-          "sesion": "MP 9: 4 F + 5 km @6:10"
+          "sesion": "MP 11: 6 F + 5 km @6:10 (estricto)"
         },
         {
           "dia": "Vie",
           "fecha": "4 dic",
           "isoDate": "2026-12-04",
-          "sesion": "Fuerza B"
+          "sesion": "Fuerza B (ligera 2 series)"
         },
         {
           "dia": "Sáb",
@@ -480,30 +480,30 @@
           "dia": "Dom",
           "fecha": "6 dic",
           "isoDate": "2026-12-06",
-          "sesion": "L 22: 12 F + 6 @6:10 + 4 F · cuestas en el último tercio"
+          "sesion": "**CARRERA 10K SEGUROS HORIZONTE** (+ 3 km cal. + 3 km enfr. = 16)"
         }
       ]
     },
     {
       "num": 10,
       "fase": "Desarrollo",
-      "nota": "Fondo medio de 10 km el jueves y tirada de 24 km.",
+      "nota": "Asimilación post-10K y redistribución aeróbica (+2 km entre semana, martes 10K aeróbico sin umbral a 48 h de la carrera) para atacar frescos la **tirada de 24 km**.",
       "fechas": "7 dic – 13 dic",
       "startDate": "2026-12-07",
       "endDate": "2026-12-13",
-      "km": 54,
+      "km": 56,
       "dias": [
         {
           "dia": "Lun",
           "fecha": "7 dic",
           "isoDate": "2026-12-07",
-          "sesion": "F 5"
+          "sesion": "F 6 regenerativo"
         },
         {
           "dia": "Mar",
           "fecha": "8 dic",
           "isoDate": "2026-12-08",
-          "sesion": "Umbral 3×10' @5:45 rec 2' (10)"
+          "sesion": "F 10 aeróbico + 6 strides suaves (sin umbral a 48 h del 10K)"
         },
         {
           "dia": "Mié",
@@ -515,7 +515,7 @@
           "dia": "Jue",
           "fecha": "10 dic",
           "isoDate": "2026-12-10",
-          "sesion": "MP 10: 4 F + 6 km @6:10"
+          "sesion": "MP 11: 5 F + 6 km @6:10"
         },
         {
           "dia": "Vie",
