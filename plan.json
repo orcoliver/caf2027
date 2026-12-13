@@ -1,10 +1,10 @@
 {
   "version": "2.2",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-13",
   "raceDate": "2027-02-21",
   "targetPace": "6:10",
   "targetTime": "4:20:12",
-  "totalKm": 924.7,
+  "totalKm": 926.6,
   "maxLongRunKm": 35,
   "weeks": [
     {
@@ -487,41 +487,41 @@
     {
       "num": 10,
       "fase": "Desarrollo",
-      "nota": "Asimilación post-10K y redistribución aeróbica (+2 km entre semana, martes 10K aeróbico sin umbral a 48 h de la carrera) para atacar frescos la **tirada de 24 km**.",
+      "nota": "Asimilación post-10K y primera tirada de 24 km. Completada al 100 % (carrera + fuerza): 57,9 km (Oliver) / 58,1 km (Beatriz). Tirada 24 km en Caracas con 2×5 km MP clavados a 6:00–6:02/km. ¡Ambos rompen metas en Garmin (4:16 / 3:57)!",
       "fechas": "7 dic – 13 dic",
       "startDate": "2026-12-07",
       "endDate": "2026-12-13",
-      "km": 56,
+      "km": 57.9,
       "dias": [
         {
           "dia": "Lun",
           "fecha": "7 dic",
           "isoDate": "2026-12-07",
-          "sesion": "F 6 regenerativo"
+          "sesion": "F 6 ✔"
         },
         {
           "dia": "Mar",
           "fecha": "8 dic",
           "isoDate": "2026-12-08",
-          "sesion": "F 10 aeróbico + 6 strides suaves (sin umbral a 48 h del 10K)"
+          "sesion": "F 11,2 (10 + 6 strides) ✔"
         },
         {
           "dia": "Mié",
           "fecha": "9 dic",
           "isoDate": "2026-12-09",
-          "sesion": "F 5 + Fuerza A"
+          "sesion": "F 5,2 + Fuerza A ✔"
         },
         {
           "dia": "Jue",
           "fecha": "10 dic",
           "isoDate": "2026-12-10",
-          "sesion": "MP 11: 5 F + 6 km @6:10"
+          "sesion": "MP 11,5: 5 F + 6 @5:32 ✔"
         },
         {
           "dia": "Vie",
           "fecha": "11 dic",
           "isoDate": "2026-12-11",
-          "sesion": "Fuerza B"
+          "sesion": "Fuerza B ✔"
         },
         {
           "dia": "Sáb",
@@ -533,7 +533,7 @@
           "dia": "Dom",
           "fecha": "13 dic",
           "isoDate": "2026-12-13",
-          "sesion": "L 24: 10 F + 2×5 @6:10 (1 km @7:00 entre) + 3 F · control bajadas"
+          "sesion": "L 24: 10 F + 2×5 @6:01 (1 km rec) + 3 F ✔"
         }
       ]
     },
