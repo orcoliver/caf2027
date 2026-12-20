@@ -1,10 +1,10 @@
 {
   "version": "2.2",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-20",
   "raceDate": "2027-02-21",
   "targetPace": "6:10",
   "targetTime": "4:20:12",
-  "totalKm": 926.6,
+  "totalKm": 927.3,
   "maxLongRunKm": 35,
   "weeks": [
     {
@@ -540,41 +540,41 @@
     {
       "num": 11,
       "fase": "Específica",
-      "nota": "Entrada en fase específica: jueves de 11 km y tirada de 26 km antes de Navidad.",
+      "nota": "Entrada en fase específica completada al 100 % de carrera: 57,7 km (Oliver) / 57,6 km (Beatriz) + Fuerza A. Pista 5×1200m @4:56 y **Tirada 26 km con 10 km continuos MP @ 6:04/km** (FC 152 Oliver / 136 Beatriz). ¡VO2 máx sube a 48 (Oliver) y 54 (Beatriz)!",
       "fechas": "14 dic – 20 dic",
       "startDate": "2026-12-14",
       "endDate": "2026-12-20",
-      "km": 57,
+      "km": 57.7,
       "dias": [
         {
           "dia": "Lun",
           "fecha": "14 dic",
           "isoDate": "2026-12-14",
-          "sesion": "F 5"
+          "sesion": "F 5 ✔"
         },
         {
           "dia": "Mar",
           "fecha": "15 dic",
           "isoDate": "2026-12-15",
-          "sesion": "Pista 5×1200 m @5:20 rec 2' (10)"
+          "sesion": "Pista 5×1200 m @4:56 rec 2' (10,2) ✔"
         },
         {
           "dia": "Mié",
           "fecha": "16 dic",
           "isoDate": "2026-12-16",
-          "sesion": "F 5 + Fuerza A"
+          "sesion": "F 5,3 + Fuerza A ✔"
         },
         {
           "dia": "Jue",
           "fecha": "17 dic",
           "isoDate": "2026-12-17",
-          "sesion": "MP 11: 4 F + 7 km @6:10"
+          "sesion": "MP 11,1: 4 F + 7 km @5:53 ✔"
         },
         {
           "dia": "Vie",
           "fecha": "18 dic",
           "isoDate": "2026-12-18",
-          "sesion": "Fuerza B"
+          "sesion": "Fuerza B (pendiente conf.)"
         },
         {
           "dia": "Sáb",
@@ -586,7 +586,7 @@
           "dia": "Dom",
           "fecha": "20 dic",
           "isoDate": "2026-12-20",
-          "sesion": "L 26: 12 F + 10 @6:10 + 4 F · cuestas en el último tercio"
+          "sesion": "L 26: 12 F + 10 @6:04 + 4 F · cuestas ✔"
         }
       ]
     },
