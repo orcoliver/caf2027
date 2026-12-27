@@ -1,10 +1,10 @@
 {
   "version": "2.2",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "raceDate": "2027-02-21",
   "targetPace": "6:10",
   "targetTime": "4:20:12",
-  "totalKm": 927.3,
+  "totalKm": 928.7,
   "maxLongRunKm": 35,
   "weeks": [
     {
@@ -593,41 +593,41 @@
     {
       "num": 12,
       "fase": "Específica · DESCARGA",
-      "nota": "Semana de descarga (Navidad) sin perder continuidad.",
+      "nota": "Semana de descarga (Navidad) completada al 100 % en carrera (incluyendo Nochebuena en Brión): 43,4 km (Oliver) / 43,6 km (Beatriz). Tirada 18 km @ 6:30/km con cadencia récord en Oliver (166,2 ppm). Fuerza A/B omitidas por fiestas.",
       "fechas": "21 dic – 27 dic",
       "startDate": "2026-12-21",
       "endDate": "2026-12-27",
-      "km": 42,
+      "km": 43.4,
       "dias": [
         {
           "dia": "Lun",
           "fecha": "21 dic",
           "isoDate": "2026-12-21",
-          "sesion": "F 5"
+          "sesion": "F 5 ✔"
         },
         {
           "dia": "Mar",
           "fecha": "22 dic",
           "isoDate": "2026-12-22",
-          "sesion": "F 7 + strides"
+          "sesion": "F 8,3 (7 + 6 strides) ✔"
         },
         {
           "dia": "Mié",
           "fecha": "23 dic",
           "isoDate": "2026-12-23",
-          "sesion": "F 4 + Fuerza A"
+          "sesion": "F 4 ✔"
         },
         {
           "dia": "Jue",
           "fecha": "24 dic",
           "isoDate": "2026-12-24",
-          "sesion": "M 8 con 4 km @6:20"
+          "sesion": "M 8,1 con 4 km @6:21 (Brión) ✔"
         },
         {
           "dia": "Vie",
           "fecha": "25 dic",
           "isoDate": "2026-12-25",
-          "sesion": "Fuerza B"
+          "sesion": "Descanso Navidad"
         },
         {
           "dia": "Sáb",
@@ -639,7 +639,7 @@
           "dia": "Dom",
           "fecha": "27 dic",
           "isoDate": "2026-12-27",
-          "sesion": "L 18 estable ~6:50"
+          "sesion": "L 18 estable @6:30 ✔"
         }
       ]
     },
